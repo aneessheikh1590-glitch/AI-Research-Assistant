@@ -1,0 +1,9 @@
+[theme]
+base = "dark"
+primaryColor = "#7C6CF2"
+backgroundColor = "#14161B"
+secondaryBackgroundColor = "#1D2028"
+textColor = "#E8E9EE"
+
+[client]
+showErrorDetails = false
